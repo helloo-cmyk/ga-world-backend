@@ -1,0 +1,12 @@
+{
+  "name": "ga-world-backend",
+  "version": "1.0.0",
+  "description": "GA World backend for license validation",
+  "main": "api/validate.js",
+  "scripts": {
+    "generate": "node scripts/generate.js"
+  },
+  "dependencies": {
+    "jsonwebtoken": "^9.0.2"
+  }
+}
